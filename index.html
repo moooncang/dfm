@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>다크 판타지 몬스터로 환생했다</title>
+<title>다크 판타지의 몬스터로 전생했다</title>
 <meta name="description" content="시체 구덩이의 이름 없는 버러지로 눈을 떠, 먹고 진화하며 격을 올리는 다크 판타지 챗봇입니다.">
 <meta name="theme-color" content="#07060a">
 <meta property="og:type" content="website">
-<meta property="og:title" content="다크 판타지 몬스터로 환생했다">
+<meta property="og:title" content="다크 판타지의 몬스터로 전생했다">
 <meta property="og:description" content="시체 구덩이의 이름 없는 버러지로 눈을 떠, 먹고 진화하며 격을 올리는 다크 판타지 챗봇입니다.">
 <meta property="og:image" content="https://moooncang.github.io/dfm/assets/img/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,7 +15,7 @@
 <link rel="preload" href="assets/font/SongMyung.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/font/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/font/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=7">
 </head>
 <body class="lock">
 
@@ -24,7 +24,7 @@
 
 <header id="top">
   <i class="pg"></i>
-  <a class="brand" href="#hero"><b></b><span>다크 판타지 몬스터로 환생했다</span></a>
+  <a class="brand" href="#hero"><b></b><span>다크 판타지의 몬스터로 전생했다</span></a>
   <nav>
     <a href="#about">작품 소개</a>
     <a href="#evo">포식과 진화</a>
@@ -32,6 +32,7 @@
     <a href="#ranks">격과 마물</a>
     <a href="#lands">땅</a>
     <a href="#scene">첫 장면</a>
+    <a href="#music">주제곡</a>
     <a href="#start">시작하기</a>
   </nav>
   <a class="play" data-crack href="#start">크랙에서 플레이하기</a>
@@ -39,7 +40,7 @@
 
 <div id="snd">
   <button data-snd="fx" aria-label="효과음"><i></i><i></i><i></i><span>효과음 <b>켬</b></span></button>
-  <button data-snd="bgm" aria-label="음악"><i></i><i></i><i></i><span>음악 <b>켬</b></span></button>
+  <button data-snd="bgm" class="off" aria-label="음악"><i></i><i></i><i></i><span>음악 <b>끔</b><em></em></span></button>
 </div>
 
 <main>
@@ -50,7 +51,7 @@
   <i class="hero-sc"></i>
   <div class="hero-in">
     <p class="hero-k"><i></i>Reborn as a Monster</p>
-    <h1 class="hero-t"><em>다크 판타지</em><span class="tw"><span class="big"><b data-s="3">몬스터로</b><b data-s="2">환생했다</b></span><i class="cut"></i></span></h1>
+    <h1 class="hero-t"><em>다크 판타지의</em><span class="tw"><span class="big"><b data-s="3">몬스터로</b><b data-s="2">전생했다</b></span><i class="cut"></i></span></h1>
     <p class="hero-l"></p>
     <div class="hero-b">
       <a class="btn fill" data-crack href="#start">크랙에서 플레이하기</a>
@@ -59,11 +60,16 @@
   </div>
   <button class="hero-cap" type="button"></button>
   <i class="hero-thr"></i>
-  <svg class="jaws" aria-hidden="true"><defs><linearGradient id="gu" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" stop-color="#060509"/><stop offset="1" stop-color="#21131b"/></linearGradient><linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop offset=".15" stop-color="#060509"/><stop offset="1" stop-color="#21131b"/></linearGradient></defs><g class="ju"><path/><rect/></g><g class="jl"><path/><rect/></g></svg>
-  <div class="eyes" aria-hidden="true"><span class="eye"><svg viewBox="0 0 100 46"><defs><radialGradient id="eg" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffd98a"/><stop offset=".3" stop-color="#ff7a3c"/><stop offset=".7" stop-color="#c2182b"/><stop offset="1" stop-color="#4a0712"/></radialGradient></defs><path fill="url(#eg)" d="M0 5Q42 -7 100 35Q52 47 15 29Z"/><ellipse class="pp" cx="50" cy="22" rx="2.6" ry="14"/></svg></span><span class="eye"><svg viewBox="0 0 100 46"><path fill="url(#eg)" d="M100 5Q58 -7 0 35Q48 47 85 29Z"/><ellipse class="pp" cx="50" cy="22" rx="2.6" ry="14"/></svg></span></div>
+  <i class="hero-hot"></i>
+  <svg class="jaws" aria-hidden="true"><defs><linearGradient id="gu" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" stop-color="#060509"/><stop offset="1" stop-color="#21131b"/></linearGradient><linearGradient id="gl" x1="0" y1="1" x2="0" y2="0"><stop offset=".15" stop-color="#060509"/><stop offset="1" stop-color="#21131b"/></linearGradient><linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0"><stop offset="0" stop-color="#e9e2d0" stop-opacity=".1"/><stop offset=".24" stop-color="#ff6a4a" stop-opacity=".5"/><stop offset=".5" stop-color="#ffb07a" stop-opacity=".98"/><stop offset=".76" stop-color="#ff6a4a" stop-opacity=".5"/><stop offset="1" stop-color="#e9e2d0" stop-opacity=".1"/></linearGradient></defs><g class="jb jd"><path/><path/></g><g class="ju"><path class="tt"/><path class="tl jd"/><path class="sh jd"/><path class="lip"/><path class="ll jd"/><path class="gm jd"/><path class="ge jd"/></g><g class="jl"><path class="tt"/><path class="tl jd"/><path class="sh jd"/><path class="lip"/><path class="ll jd"/><path class="gm jd"/><path class="ge jd"/></g></svg>
+  <svg class="face" aria-hidden="true"></svg>
+  <div class="eyes" aria-hidden="true"><span class="eye"></span><span class="eye"></span></div>
+  <canvas class="gfx" aria-hidden="true"></canvas>
   <i class="hero-sp"></i>
+  <i class="hero-gr"></i>
+  <i class="hero-fl"></i>
   <ol class="ladder"></ol>
-  <button class="hero-open" type="button" aria-label="들어가기"><i></i></button>
+  <button class="hero-open" type="button" aria-label="들어가기"><span class="hint"><i></i><b>Enter</b><small>눌러서 들어가기 · 들어가면 음악이 나옵니다</small></span></button>
 </section>
 
 <div class="band" aria-hidden="true"><div></div></div>
@@ -157,6 +163,28 @@
   <div class="chat" data-rv></div>
 </section>
 
+<section id="music" class="sec">
+  <header class="sh" data-rv>
+    <p class="en">Theme</p>
+    <div class="sh-t">
+      <h2>주제곡</h2>
+      <p class="ds">작품의 주제곡 두 곡입니다. 곡을 고르면 바로 재생되고, 노래를 따라 가사와 번역이 나옵니다.</p>
+    </div>
+  </header>
+  <div class="ost" data-rv>
+    <button class="ost-art" type="button" aria-label="재생 · 멈춤"></button>
+    <div class="ost-side">
+      <ol class="ost-list"></ol>
+      <div class="ost-ly" aria-live="off"><p class="en"></p><p class="ko"></p><p class="nx"></p></div>
+      <div class="ost-ctl">
+        <button class="ost-pp" type="button" aria-label="재생 · 멈춤"><i></i></button>
+        <input class="ost-bar" type="range" min="0" max="1000" value="0" step="1" aria-label="재생 위치">
+        <span class="ost-tm">0:00 / 0:00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="start" class="sec">
   <header class="sh" data-rv>
     <p class="en">Begin</p>
@@ -172,7 +200,7 @@
   <svg class="cj t" aria-hidden="true"><path/></svg>
   <div class="cta-in" data-rv>
     <p class="cta-k">Reborn as a Monster</p>
-    <p class="cta-t"><em>다크 판타지</em>몬스터로 환생했다</p>
+    <p class="cta-t"><em>다크 판타지의</em>몬스터로 전생했다</p>
     <a class="btn fill big" data-crack href="#start">크랙에서 플레이하기</a>
   </div>
   <svg class="cj b" aria-hidden="true"><path/></svg>
@@ -181,7 +209,7 @@
 </main>
 
 <footer>
-  <p class="ft-t">다크 판타지 몬스터로 환생했다</p>
+  <p class="ft-t">다크 판타지의 몬스터로 전생했다</p>
   <p>글꼴 Song Myung · Grenze Gotisch · Pretendard (SIL Open Font License)</p>
 </footer>
 
@@ -193,7 +221,7 @@
 </div>
 <div id="toast" role="status"></div>
 
-<script src="assets/data.js?v=6"></script>
-<script src="assets/site.js?v=6"></script>
+<script src="assets/data.js?v=7"></script>
+<script src="assets/site.js?v=7"></script>
 </body>
 </html>
